@@ -1,6 +1,3 @@
-
-# Oracle服务器搭建教程
-
 # Oracle Cloud新建实例
 
 <aside>
